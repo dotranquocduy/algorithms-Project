@@ -1,0 +1,14 @@
+D:\algorithm\search\linearSearch\c#\bin\Debug\net9.0\LinearSearchApp.exe
+D:\algorithm\search\linearSearch\c#\bin\Debug\net9.0\LinearSearchApp.deps.json
+D:\algorithm\search\linearSearch\c#\bin\Debug\net9.0\LinearSearchApp.runtimeconfig.json
+D:\algorithm\search\linearSearch\c#\bin\Debug\net9.0\LinearSearchApp.dll
+D:\algorithm\search\linearSearch\c#\bin\Debug\net9.0\LinearSearchApp.pdb
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.AssemblyInfoInputs.cache
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.AssemblyInfo.cs
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.csproj.CoreCompileInputs.cache
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.dll
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\refint\LinearSearchApp.dll
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.pdb
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\LinearSearchApp.genruntimeconfig.cache
+D:\algorithm\search\linearSearch\c#\obj\Debug\net9.0\ref\LinearSearchApp.dll
